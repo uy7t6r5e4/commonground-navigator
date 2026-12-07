@@ -1,0 +1,6 @@
+{
+  "serverUrl": "",
+  "servers": [],
+  "updatedAt": "2026-12-07T18:16:00+05:30",
+  "note": "Set serverUrl (and/or servers[]) to your live Common Ground server origin, e.g. https://practice.example.com"
+}
